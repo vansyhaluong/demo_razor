@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\add.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\add.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\models\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\models\\studentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\demo_razor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\demo_razor.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\asp.net\\demo_razor\\demo_razor\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{16018794-A6A5-43DE-A40F-C1117C8E09A9}|demo_razor\\demo_razor.csproj|solutionrelative:demo_razor\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Add.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Add.cshtml.cs",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Add.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Add.cshtml.cs",
+              "RelativeToolTip": "demo_razor\\Pages\\Add.cshtml.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwBkAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T01:48:13.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentService.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Models\\StudentService.cs",
+              "RelativeDocumentMoniker": "demo_razor\\Models\\StudentService.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Models\\StudentService.cs",
+              "RelativeToolTip": "demo_razor\\Models\\StudentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:12:31.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "demo_razor\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Models\\Student.cs",
+              "RelativeToolTip": "demo_razor\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:11:52.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "demo_razor.csproj",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\demo_razor.csproj",
+              "RelativeDocumentMoniker": "demo_razor\\demo_razor.csproj",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\demo_razor.csproj",
+              "RelativeToolTip": "demo_razor\\demo_razor.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-04T13:11:19.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "demo_razor\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:11:03.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Program.cs",
+              "RelativeDocumentMoniker": "demo_razor\\Program.cs",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Program.cs",
+              "RelativeToolTip": "demo_razor\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T13:15:49.285Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Add.cshtml",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Add.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Add.cshtml",
+              "RelativeToolTip": "demo_razor\\Pages\\Add.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T01:26:25.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Index.cshtml",
+              "RelativeToolTip": "demo_razor\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-04T13:10:56.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "demo_razor\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T01:19:43.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "demo_razor\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T01:19:48.464Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "demo_razor\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\admin\\OneDrive\\M\u00E1y t\u00EDnh\\ASP.NET\\demo_razor\\demo_razor\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "demo_razor\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-05T01:19:57.788Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

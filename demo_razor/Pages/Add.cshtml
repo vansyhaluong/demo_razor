@@ -1,0 +1,16 @@
+﻿@page
+@model demo_razor.Pages.AddModel
+@{
+}
+<form method="post" asp-page-handler="Edit">
+	<div class="mb-3">
+		<label for="name" class="form-label">Id</label>
+		<input type="text" asp-for="Student.Id" class="form-control" >
+		
+	</div>
+	<div class="mb-3">
+		<label for="name" class="form-label">Name</label>
+		<input type="text" asp-for="Student.Name" class="form-control" >
+	</div>
+	<button type="submit" class="btn btn-primary">Submit</button>
+</form>

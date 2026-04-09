@@ -1,0 +1,24 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+@foreach(var item in Model.Students)
+{
+    <p>@item.Id -@item.Name</p>
+    <form method="post" asp-page-handler="Delete">
+        		<input type="hidden" name="id" value="@item.Id" />
+		<button type="submit" class="btn btn-danger">Delete</button>
+    </form>
+    <form method="get" asp-page-handler="Edit" asp-page="Add">
+        		<input type="hidden" name="id" value="@item.Id" />
+		<button type="submit" class="btn btn-primary">Edit</button>
+    </form>
+}
+<a asp-page="Add">Add New</a>
